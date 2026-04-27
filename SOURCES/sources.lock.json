@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Clone-PP-1.08.tar.gz",
+      "gost12": "ccdc95295a9379a6f67bc2a131c350cf0c539abb07038191de553ef5b340fa8c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Clone-PP-1.08.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Clone/Clone-PP-1.08.tar.gz",
+      "sha256": "57203094a5d8574b6a00951e8f2399b666f4e74f9511d9c9fb5b453d5d11f578",
+      "size": 9527,
+      "token": "https://cpan.metacpan.org/modules/by-module/Clone/Clone-PP-1.08.tar.gz",
+      "wanted": "Clone-PP-1.08.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Clone-PP",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.08-1",
+    "name": "perl-Clone-PP",
+    "release": "1",
+    "version": "1.08"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Clone-PP.spec",
+    "gost12": "7eec75032d0b8115f4f08bf3e914415ac78a067d82d8dadad42ce0478a1db7d0",
+    "preprocessed_sha256": "4aa2e792c3eea0e35d54f2d37a0d8e01fc5917d51b6eef91f967eb27e8104131",
+    "sha256": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Clone-PP",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.08-1",
+        "old": "1.08-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Clone-PP",
+        "old": "perl-Clone-PP"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.08",
+        "old": "1.08"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Clone-PP-1.08.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255",
+      "exists_in_core": true,
+      "new_sha256": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255",
+      "old_lock_sha256": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255"
+    },
+    "spec_file": "perl-Clone-PP.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Clone-PP",
+  "run_id": "20260427T175349Z"
+}

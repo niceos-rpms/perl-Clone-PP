@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-clone-pp:perl-clone-pp:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Clone-PP@1.08-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "92fe94cd3e1ae03d0dd9f16e5391679ba52870c57c78c1c399d8aef3b8507935",
+  "metadata_format": 2,
+  "package_dir": "perl-Clone-PP",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Clone-PP.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Clone-PP-1.08.tar.gz",
+        "gost12": "ccdc95295a9379a6f67bc2a131c350cf0c539abb07038191de553ef5b340fa8c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Clone-PP-1.08.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Clone/Clone-PP-1.08.tar.gz",
+        "sha256": "57203094a5d8574b6a00951e8f2399b666f4e74f9511d9c9fb5b453d5d11f578",
+        "size": 9527,
+        "token": "https://cpan.metacpan.org/modules/by-module/Clone/Clone-PP-1.08.tar.gz",
+        "wanted": "Clone-PP-1.08.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.08-1",
+    "gost12": "7eec75032d0b8115f4f08bf3e914415ac78a067d82d8dadad42ce0478a1db7d0",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Clone-PP",
+    "preprocessed_sha256": "4aa2e792c3eea0e35d54f2d37a0d8e01fc5917d51b6eef91f967eb27e8104131",
+    "release": "1",
+    "sha256": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255",
+    "summary": "Recursively copy Perl data types",
+    "url": "https://metacpan.org/release/Clone-PP",
+    "version": "1.08"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

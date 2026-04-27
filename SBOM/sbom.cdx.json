@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Clone-PP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Clone-PP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Clone-PP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.08-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "92fe94cd3e1ae03d0dd9f16e5391679ba52870c57c78c1c399d8aef3b8507935"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Clone-PP@1.08-1",
+      "type": "library",
+      "version": "1.08-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "57203094a5d8574b6a00951e8f2399b666f4e74f9511d9c9fb5b453d5d11f578"
+        }
+      ],
+      "name": "Clone-PP-1.08.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Clone/Clone-PP-1.08.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Clone-PP-1.08.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Clone-PP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Clone-PP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Clone-PP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.08-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "953d1d76eee9df3e179d8ff2e2957cab5f886f0998bf79f78213524b56de1255"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "92fe94cd3e1ae03d0dd9f16e5391679ba52870c57c78c1c399d8aef3b8507935"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Clone-PP@1.08-1",
+      "type": "library",
+      "version": "1.08-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
